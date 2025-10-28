@@ -1,17 +1,5 @@
 Welcome to the temp wiki!
-# Tiêu đề cấp 1
-## Tiêu đề cấp 2
-### Tiêu đề cấp 3
 
-Đây là **chữ in đậm**, đây là *chữ in nghiêng*.
-
-- Danh sách 1
-- Danh sách 2
-  - Danh sách con
-
-[Đây là link tới Google](https://google.com)
-
-![Đây là hình ảnh](https://link-to-image.com/image.jpg)
 <h1 align="center">🧙‍♂️ Danh sách Nhân vật</h1>
 
 <p align="center">
